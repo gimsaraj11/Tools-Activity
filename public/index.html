@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Welcome</title>
+</head>
+<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:sans-serif;background:#f5f5f3;">
+  <div style="width:100%;max-width:320px;padding:2rem;">
+    <p style="font-size:20px;font-weight:600;color:#111;margin:0 0 0.4rem;">Welcome</p>
+    <p style="font-size:13px;color:#888;margin:0 0 1.5rem;">Enter your name to receive a greeting.</p>
+    <form action="/greet" method="POST">
+      <input
+        type="text"
+        name="name"
+        placeholder="Your name"
+        required
+        autocomplete="off"
+        style="width:100%;padding:9px 12px;border:1px solid #ddd;border-radius:6px;font-size:14px;box-sizing:border-box;outline:none;margin-bottom:10px;"
+      />
+      <button
+        type="submit"
+        style="width:100%;padding:9px;background:#111;color:#fff;border:none;border-radius:6px;font-size:14px;cursor:pointer;"
+      >
+        Get Greeting
+      </button>
+    </form>
+  </div>
+</body>
+</html>
